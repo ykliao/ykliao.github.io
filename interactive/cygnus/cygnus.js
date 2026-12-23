@@ -25,13 +25,13 @@ PanoramaStudioViewerParams = {
 	        "zoom": 1
 	    },
 	"camera": {
-	        "maxpan": 60.828543389878035,
-	        "maxtilt": 8.106687228375154,
+	        "maxpan": 60.80330856582083,
+	        "maxtilt": 8.97728865834851,
 	        "minpan": 0,
-	        "mintilt": -9.772185616150292
+	        "mintilt": -9.002523482405723
 	    },
 	"id": "cygnus",
-	"image":{"baseindex":1,"bitmap":[{"height":42631,"src":"cygnus_tiles/cygnus_t_1_%000y_%000x.jpg","tilesize":667,"width":145042},{"height":21316,"src":"cygnus_tiles/cygnus_t_2_%000y_%000x.jpg","tilesize":667,"width":72521},{"height":10658,"src":"cygnus_tiles/cygnus_t_3_%000y_%000x.jpg","tilesize":667,"width":36261},{"height":5329,"src":"cygnus_tiles/cygnus_t_4_%000y_%000x.jpg","tilesize":667,"width":18131},{"height":2665,"src":"cygnus_tiles/cygnus_t_5_%000y_%000x.jpg","tilesize":667,"width":9066},{"height":1333,"src":"cygnus_tiles/cygnus_t_6_%000y_%000x.jpg","tilesize":667,"width":4533},{"height":667,"src":"cygnus_tiles/cygnus_t_7_%000y_%000x.jpg","tilesize":667,"width":2267}],"multilevel":true,"preview":{"src":"cygnus_tiles/cygnus_preview.jpg"},"projection":"planar"},
+	"image":{"baseindex":1,"bitmap":[{"height":42872,"src":"cygnus_tiles/cygnus_t_1_%000y_%000x.jpg","tilesize":670,"width":144982},{"height":21436,"src":"cygnus_tiles/cygnus_t_2_%000y_%000x.jpg","tilesize":670,"width":72491},{"height":10718,"src":"cygnus_tiles/cygnus_t_3_%000y_%000x.jpg","tilesize":670,"width":36246},{"height":5359,"src":"cygnus_tiles/cygnus_t_4_%000y_%000x.jpg","tilesize":670,"width":18123},{"height":2680,"src":"cygnus_tiles/cygnus_t_5_%000y_%000x.jpg","tilesize":670,"width":9062},{"height":1340,"src":"cygnus_tiles/cygnus_t_6_%000y_%000x.jpg","tilesize":670,"width":4531},{"height":670,"src":"cygnus_tiles/cygnus_t_7_%000y_%000x.jpg","tilesize":670,"width":2266}],"multilevel":true,"preview":{"src":"cygnus_tiles/cygnus_preview.jpg"},"projection":"planar"},
 	"view": {
 	        "mode": "fitInWindow"
 	    }
