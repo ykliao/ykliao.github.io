@@ -25,13 +25,13 @@ PanoramaStudioViewerParams = {
 	        "zoom": 1
 	    },
 	"camera": {
-	        "maxpan": 60.80330856582083,
-	        "maxtilt": 8.97728865834851,
+	        "maxpan": 57.58586849852793,
+	        "maxtilt": 29.770783681480452,
 	        "minpan": 0,
-	        "mintilt": -9.002523482405723
+	        "mintilt": -0.6497967194728759
 	    },
 	"id": "cygnus",
-	"image":{"baseindex":1,"bitmap":[{"height":42872,"src":"cygnus_tiles/cygnus_t_1_%000y_%000x.jpg","tilesize":670,"width":144982},{"height":21436,"src":"cygnus_tiles/cygnus_t_2_%000y_%000x.jpg","tilesize":670,"width":72491},{"height":10718,"src":"cygnus_tiles/cygnus_t_3_%000y_%000x.jpg","tilesize":670,"width":36246},{"height":5359,"src":"cygnus_tiles/cygnus_t_4_%000y_%000x.jpg","tilesize":670,"width":18123},{"height":2680,"src":"cygnus_tiles/cygnus_t_5_%000y_%000x.jpg","tilesize":670,"width":9062},{"height":1340,"src":"cygnus_tiles/cygnus_t_6_%000y_%000x.jpg","tilesize":670,"width":4531},{"height":670,"src":"cygnus_tiles/cygnus_t_7_%000y_%000x.jpg","tilesize":670,"width":2266}],"multilevel":true,"preview":{"src":"cygnus_tiles/cygnus_preview.jpg"},"projection":"planar"},
+	"image":{"baseindex":1,"bitmap":[{"height":72536,"src":"cygnus_tiles/cygnus_t_1_%000y_%000x.jpg","tilesize":567,"width":137310},{"height":36268,"src":"cygnus_tiles/cygnus_t_2_%000y_%000x.jpg","tilesize":567,"width":68655},{"height":18134,"src":"cygnus_tiles/cygnus_t_3_%000y_%000x.jpg","tilesize":567,"width":34328},{"height":9067,"src":"cygnus_tiles/cygnus_t_4_%000y_%000x.jpg","tilesize":567,"width":17164},{"height":4534,"src":"cygnus_tiles/cygnus_t_5_%000y_%000x.jpg","tilesize":567,"width":8582},{"height":2267,"src":"cygnus_tiles/cygnus_t_6_%000y_%000x.jpg","tilesize":567,"width":4291},{"height":1134,"src":"cygnus_tiles/cygnus_t_7_%000y_%000x.jpg","tilesize":567,"width":2146},{"height":567,"src":"cygnus_tiles/cygnus_t_8_%000y_%000x.jpg","tilesize":567,"width":1073}],"multilevel":true,"preview":{"src":"cygnus_tiles/cygnus_preview.jpg"},"projection":"planar"},
 	"view": {
 	        "mode": "fitInWindow"
 	    }
